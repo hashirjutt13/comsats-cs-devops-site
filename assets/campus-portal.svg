@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Computer science department learning space</title>
+  <desc id="desc">A stylized university computer lab and campus portal scene for a department website.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d8f3ff"/>
+      <stop offset="52%" stop-color="#f5fbff"/>
+      <stop offset="100%" stop-color="#e4efe8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#144f6d"/>
+      <stop offset="100%" stop-color="#0c2438"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#16a37d"/>
+      <stop offset="100%" stop-color="#f0b429"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <rect x="0" y="570" width="1200" height="190" fill="#dce8dd"/>
+  <path d="M0 572 C200 518 356 612 532 552 C722 487 892 550 1200 505 L1200 760 L0 760 Z" fill="#c4d9ca"/>
+  <rect x="95" y="180" width="1010" height="410" rx="18" fill="#f8fbf8" stroke="#9db6a7" stroke-width="4"/>
+  <rect x="138" y="226" width="924" height="315" fill="#edf5ef"/>
+  <rect x="175" y="271" width="230" height="180" rx="10" fill="#ffffff" stroke="#aac2b3" stroke-width="4"/>
+  <rect x="451" y="271" width="298" height="180" rx="12" fill="url(#screen)"/>
+  <rect x="793" y="271" width="230" height="180" rx="10" fill="#ffffff" stroke="#aac2b3" stroke-width="4"/>
+  <rect x="198" y="300" width="184" height="16" rx="8" fill="#2b6f5b"/>
+  <rect x="198" y="335" width="136" height="14" rx="7" fill="#8fb5a3"/>
+  <rect x="198" y="366" width="164" height="14" rx="7" fill="#8fb5a3"/>
+  <rect x="198" y="397" width="98" height="14" rx="7" fill="#f0b429"/>
+  <rect x="818" y="300" width="181" height="16" rx="8" fill="#2b6f5b"/>
+  <rect x="818" y="335" width="126" height="14" rx="7" fill="#8fb5a3"/>
+  <rect x="818" y="366" width="154" height="14" rx="7" fill="#8fb5a3"/>
+  <rect x="818" y="397" width="112" height="14" rx="7" fill="#f0b429"/>
+  <path d="M500 382 L548 330 L594 382 L645 318 L698 382" fill="none" stroke="#37d1a2" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="548" cy="330" r="13" fill="#f0b429"/>
+  <circle cx="645" cy="318" r="13" fill="#f0b429"/>
+  <rect x="511" y="429" width="178" height="14" rx="7" fill="#d9f7ec"/>
+  <rect x="558" y="452" width="84" height="12" rx="6" fill="#7de0c1"/>
+  <rect x="320" y="512" width="560" height="43" rx="21" fill="url(#accent)"/>
+  <rect x="260" y="616" width="680" height="38" rx="19" fill="#244f43" opacity="0.15"/>
+  <circle cx="204" cy="138" r="42" fill="#f0b429" opacity="0.72"/>
+  <circle cx="1005" cy="134" r="32" fill="#16a37d" opacity="0.22"/>
+  <circle cx="1053" cy="116" r="18" fill="#16a37d" opacity="0.22"/>
+</svg>

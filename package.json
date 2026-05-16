@@ -1,0 +1,16 @@
+{
+  "name": "comsats-cs-devops-site",
+  "version": "1.0.0",
+  "description": "Static COMSATS Lahore Computer Science department website with Docker, GitHub Actions CI/CD, and Render deployment workflows.",
+  "private": true,
+  "scripts": {
+    "lint:html": "htmlhint \"*.html\"",
+    "lint:css": "stylelint \"css/**/*.css\"",
+    "lint": "npm run lint:html && npm run lint:css"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.7.1",
+    "stylelint": "^16.25.0",
+    "stylelint-config-standard": "^39.0.1"
+  }
+}
